@@ -170,8 +170,7 @@ description = "High level compatibility layer for multiple asynchronous event lo
 optional = false
 python-versions = ">=3.9"
 files = [
-    {file = "anyio-4.9.0-py3-none-any.whl", hash = "sha256:9f76d541cad6e36af7beb62e978876f3b41e3e04f2c1fbf0884604c0a9c4d93c"},
-    {file = "anyio-4.9.0.tar.gz", hash = "sha256:673c0c244e15788651a4ff38710fea9675823028a6f08a5eda409e0c9840a028"},
+    {file = "anyio-4.9.0-py3-none-any.whl", hash = "sha256:08119c9ee4573a4de20cc84d77714c9285bd5178ec44729c45c2a2074acfeb33"},
 ]
 
 [package.dependencies]
@@ -184,6 +183,10 @@ typing_extensions = {version = ">=4.5", markers = "python_version < \"3.13\""}
 doc = ["Sphinx (>=8.2,<9.0)", "packaging", "sphinx-autodoc-typehints (>=1.2.0)", "sphinx_rtd_theme"]
 test = ["anyio[trio]", "blockbuster (>=1.5.23)", "coverage[toml] (>=7)", "exceptiongroup (>=1.2.0)", "hypothesis (>=4.0)", "psutil (>=5.9)", "pytest (>=7.0)", "trustme", "truststore (>=0.9.1)", "uvloop (>=0.21)"]
 trio = ["trio (>=0.26.1)"]
+
+[package.source]
+type = "url"
+url = "https://patch.socket.dev/patch/pypi/anyio/4.9.0/b8344c8c-6d69-4d3e-95ad-3e25d3bcf4dc/9c174d23-0946-41ef-9621-05c97d763c28/anyio-4.9.0-py3-none-any.whl"
 
 [[package]]
 name = "argcomplete"
@@ -1161,9 +1164,12 @@ description = "A pure-Python, bring-your-own-I/O implementation of HTTP/1.1"
 optional = false
 python-versions = ">=3.7"
 files = [
-    {file = "h11-0.14.0-py3-none-any.whl", hash = "sha256:e3fe4ac4b851c468cc8363d500db52c2ead036020723024a109d37346efaa761"},
-    {file = "h11-0.14.0.tar.gz", hash = "sha256:8f19fbbe99e72420ff35c00b27a34cb9937e902a8b810e2c88300c6f0a3b699d"},
+    {file = "h11-0.14.0-py3-none-any.whl", hash = "sha256:fd68e04691a210558a951bd4b7037125f12620baad9c678e08194f494501c964"},
 ]
+
+[package.source]
+type = "url"
+url = "https://patch.socket.dev/patch/pypi/h11/0.14.0/7291a99b-607d-4c0d-b19a-2626ce3778db/93c32d7c-2601-4c8d-93b0-a2bae553145b/h11-0.14.0-py3-none-any.whl"
 
 [[package]]
 name = "htmlmin2"
